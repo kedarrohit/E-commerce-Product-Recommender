@@ -33,15 +33,12 @@ A production-ready hybrid recommendation system that combines collaborative filt
 - **ML Libraries**: scikit-learn, implicit, sentence-transformers
 - **LLM**: Hugging Face Transformers (free models)
 - **Database**: SQLite (dev) / PostgreSQL (prod)
-- **Deployment**: Docker, Docker Compose
-- **Testing**: pytest, TestClient
 
 ## 📦 Installation
 
 ### Prerequisites
 
 - Python 3.9+
-- Docker (optional, for containerized deployment)
 
 ### Local Development
 
@@ -74,18 +71,7 @@ A production-ready hybrid recommendation system that combines collaborative filt
 
 The API will be available at `http://localhost:8000`
 
-### Docker Deployment
 
-1. **Build and run with Docker Compose**
-   ```bash
-   docker-compose up --build
-   ```
-
-2. **Or build and run with Docker**
-   ```bash
-   docker build -t llm-recommender .
-   docker run -p 8000:8000 llm-recommender
-   ```
 
 ## 📊 Sample Data
 
