@@ -208,44 +208,6 @@ HUGGINGFACE_API_TOKEN=your_token_here
 - **Memory Usage**: ~500MB for full model
 - **Concurrent Users**: Supports 100+ concurrent requests
 
-## 🚀 Production Deployment
-
-### Using Docker Compose (Recommended)
-
-```bash
-# Production deployment
-docker-compose -f docker-compose.prod.yml up -d
-
-# Scale the service
-docker-compose up --scale recommender-api=3
-```
-
-### Using Kubernetes
-
-```yaml
-apiVersion: apps/v1
-kind: Deployment
-metadata:
-  name: recommender-api
-spec:
-  replicas: 3
-  selector:
-    matchLabels:
-      app: recommender-api
-  template:
-    metadata:
-      labels:
-        app: recommender-api
-    spec:
-      containers:
-      - name: recommender-api
-        image: llm-recommender:latest
-        ports:
-        - containerPort: 8000
-        env:
-        - name: DATABASE_URL
-          value: "postgresql://user:pass@postgres:5432/recommender"
-```
 
 ## 🔍 Monitoring
 
